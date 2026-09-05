@@ -84,7 +84,8 @@ I prioritize:
 
 ## Education & Certifications
 
-- **Computer Software Engineering coursework** — Universidad Nacional del Sur
+- **Computer Software Engineering coursework** — National University of the South
+- **Generative AI Leader** - Google Cloud Certificate through National University of Cordoba
 - **Google Data Analytics Professional Certificate** — Google
 - **Programming with Python Professional Certificate** — OpenEDG Python Institute
 - **Career Essentials in Generative AI** — Microsoft and LinkedIn
