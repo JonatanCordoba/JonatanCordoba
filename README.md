@@ -84,6 +84,7 @@ I prioritize:
 
 ## Education & Certifications
 
+- **Machine Learning Engineering Fellowship** — AnyoneAI
 - **Computer Software Engineering coursework** — National University of the South
 - **Generative AI Leader** - Google Cloud Certificate through National University of Cordoba
 - **Google Data Analytics Professional Certificate** — Google
