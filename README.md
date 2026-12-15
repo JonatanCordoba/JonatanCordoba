@@ -8,7 +8,8 @@ My background includes approximately seven years of combined professional experi
 
 Based in Argentina. Open to fully remote opportunities with international teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatancordoba)
+[![Professional Portfolio](https://img.shields.io/badge/Professional_Portfolio-F59E0B?style=for-the-badge&logo=githubpages&logoColor=0F172A)](https://jonatancordoba.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatancordoba)
 
 ## Selected Engineering Projects
 
